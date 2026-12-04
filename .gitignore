@@ -1,0 +1,16 @@
+# corpus (copyrighted, not distributed)
+data/
+
+# model weights and intermediate caches
+*.pt
+*.pth
+*.pkl
+*.safetensors
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
