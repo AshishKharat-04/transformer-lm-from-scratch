@@ -59,7 +59,7 @@ Held-out perplexity on 30 sentences from unseen chapters (lower is better). Each
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/transformer-lm-from-scratch.git
+git clone https://github.com/AshishKharat-04/transformer-lm-from-scratch.git
 cd transformer-lm-from-scratch
 pip install -r requirements.txt
 ```
