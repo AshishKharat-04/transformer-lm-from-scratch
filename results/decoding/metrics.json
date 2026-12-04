@@ -1,0 +1,138 @@
+{
+  "lm_held_out_perplexity": 233.86253641914772,
+  "context_limit": 256,
+  "overflow_policy": "reject",
+  "decoding_grid": [
+    {
+      "setting": "greedy",
+      "token_f1_mean": 0.3,
+      "exact_match_mean": 0.3,
+      "distinct2_mean": 0.7145942468523113,
+      "repetition_rate_mean": 0.19840647857889238,
+      "latency_ms_per_token": 5.186155807695496
+    },
+    {
+      "setting": "beam",
+      "token_f1_mean": 0.4,
+      "exact_match_mean": 0.4,
+      "distinct2_mean": 0.8001567398119122,
+      "repetition_rate_mean": 0.07936507936507937,
+      "latency_ms_per_token": 16.17204218590674
+    },
+    {
+      "setting": "sample_T0.7",
+      "token_f1_mean": 0.15,
+      "exact_match_mean": 0.13333333333333333,
+      "distinct2_mean": 0.9806671790367444,
+      "repetition_rate_mean": 0.0,
+      "latency_ms_per_token": 4.6125766527776975
+    },
+    {
+      "setting": "sample_T1.0",
+      "token_f1_mean": 0.03333333333333333,
+      "exact_match_mean": 0.03333333333333333,
+      "distinct2_mean": 1.0,
+      "repetition_rate_mean": 0.0,
+      "latency_ms_per_token": 7.84864997222341
+    },
+    {
+      "setting": "sample_T1.3",
+      "token_f1_mean": 0.03333333333333333,
+      "exact_match_mean": 0.03333333333333333,
+      "distinct2_mean": 1.0,
+      "repetition_rate_mean": 0.0,
+      "latency_ms_per_token": 4.50114907905922
+    },
+    {
+      "setting": "topk20_T0.7",
+      "token_f1_mean": 0.1722222222222222,
+      "exact_match_mean": 0.13333333333333333,
+      "distinct2_mean": 0.9547637346550392,
+      "repetition_rate_mean": 0.0,
+      "latency_ms_per_token": 4.24559516773504
+    },
+    {
+      "setting": "topk20_T1.0",
+      "token_f1_mean": 0.16111111111111112,
+      "exact_match_mean": 0.13333333333333333,
+      "distinct2_mean": 0.987962962962963,
+      "repetition_rate_mean": 0.0,
+      "latency_ms_per_token": 3.0937523397418243
+    },
+    {
+      "setting": "topk20_T1.3",
+      "token_f1_mean": 0.08888888888888889,
+      "exact_match_mean": 0.06666666666666667,
+      "distinct2_mean": 0.989404572036151,
+      "repetition_rate_mean": 0.0,
+      "latency_ms_per_token": 2.9753089775608594
+    },
+    {
+      "setting": "topp0.9_T0.7",
+      "token_f1_mean": 0.1722222222222222,
+      "exact_match_mean": 0.13333333333333333,
+      "distinct2_mean": 0.975600224210064,
+      "repetition_rate_mean": 0.0,
+      "latency_ms_per_token": 3.2274832029935734
+    },
+    {
+      "setting": "topp0.9_T1.0",
+      "token_f1_mean": 0.03333333333333333,
+      "exact_match_mean": 0.03333333333333333,
+      "distinct2_mean": 1.0,
+      "repetition_rate_mean": 0.0,
+      "latency_ms_per_token": 3.201264086532646
+    },
+    {
+      "setting": "topp0.9_T1.3",
+      "token_f1_mean": 0.03333333333333333,
+      "exact_match_mean": 0.03333333333333333,
+      "distinct2_mean": 1.0,
+      "repetition_rate_mean": 0.0,
+      "latency_ms_per_token": 3.182913427353069
+    }
+  ],
+  "forced_choice_accuracy": 0.3,
+  "cache_equivalence": {
+    "max_abs_diff": 2.86102294921875e-06,
+    "greedy_agreement": true
+  },
+  "cache_benchmark": [
+    {
+      "prompt_len": 16,
+      "cached_ms_per_token": 3.481761293275462,
+      "uncached_ms_per_token": 2.4140387090043194,
+      "peak_mb": 0.8427734375,
+      "uncached_peak_mb": 2.939453125
+    },
+    {
+      "prompt_len": 64,
+      "cached_ms_per_token": 3.738912903974133,
+      "uncached_ms_per_token": 2.8082064518164245,
+      "peak_mb": 3.2451171875,
+      "uncached_peak_mb": 5.9892578125
+    },
+    {
+      "prompt_len": 128,
+      "cached_ms_per_token": 2.9442419350567843,
+      "uncached_ms_per_token": 2.5652709657386423,
+      "peak_mb": 6.4482421875,
+      "uncached_peak_mb": 10.0830078125
+    }
+  ],
+  "speculative": [
+    {
+      "gamma": 2,
+      "acceptance_rate": 0.3696969696969697,
+      "target_calls_per_token": 0.5815972222222222,
+      "wall_s": 1.4194759001256898
+    },
+    {
+      "gamma": 4,
+      "acceptance_rate": 0.19047619047619047,
+      "target_calls_per_token": 0.5815972222222222,
+      "wall_s": 1.7960927000967786
+    }
+  ],
+  "speculative_tv_distance": 0.0165813788734551
+}

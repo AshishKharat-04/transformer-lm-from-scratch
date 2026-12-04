@@ -1,0 +1,18 @@
+{
+  "experiment": "part2",
+  "smoke_test": false,
+  "vocab_size": 8000,
+  "d_model": 256,
+  "n_layers": 4,
+  "n_heads": 8,
+  "n_kv_heads": 2,
+  "d_ff": 1024,
+  "max_seq_len": 256,
+  "dropout": 0.1,
+  "pos_emb_type": "sinusoidal",
+  "attention_scale": null,
+  "norm_first": false,
+  "attention_type": "standard",
+  "kv_latent_dim": null,
+  "param_count": 4810240
+}

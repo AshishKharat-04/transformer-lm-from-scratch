@@ -1,0 +1,244 @@
+{
+ "closed": [
+  {
+   "id": "closed_0",
+   "prompt": "Mr. and Mrs. Dursley, of number four, Privet",
+   "reference": "Drive",
+   "source": "book1 / CHAPTER 1",
+   "evidence": "the boy who lived m r and mrs dursley of number four privet drive were proud to say that they were perfectly normal thank you"
+  },
+  {
+   "id": "closed_1",
+   "prompt": "Harry Potter, the boy who",
+   "reference": "lived",
+   "source": "book1 / CHAPTER 1",
+   "evidence": "the boy who lived m r and mrs dursley of number four privet drive were proud t"
+  },
+  {
+   "id": "closed_2",
+   "prompt": "Professor Albus",
+   "reference": "Dumbledore",
+   "source": "book1 / CHAPTER 1",
+   "evidence": "though it had been broken at least twice this man s name was albus dumbledore albus dumbledore didn t seem to realize that he had just arr"
+  },
+  {
+   "id": "closed_3",
+   "prompt": "Keeper of Keys and Grounds at",
+   "reference": "Hogwarts",
+   "source": "book1 / CHAPTER 4",
+   "evidence": "iant chuckled true i haven t introduced meself rubeus hagrid keeper of keys and grounds at hogwarts he held out an enormous hand and shook harry s whole arm wha"
+  },
+  {
+   "id": "closed_4",
+   "prompt": "Gryffindor, Hufflepuff, Ravenclaw, and",
+   "reference": "Slytherin",
+   "source": "book1 / CHAPTER 7",
+   "evidence": "common room the four houses are called gryffindor hufflepuff ravenclaw and slytherin each house has its own noble history and each has produced o"
+  },
+  {
+   "id": "closed_5",
+   "prompt": "He caught the Golden",
+   "reference": "Snitch",
+   "source": "book1 / CHAPTER 10",
+   "evidence": "and had little fluttering silver wings this said wood is the golden snitch and it s the most important ball of the lot it s very hard t"
+  },
+  {
+   "id": "closed_6",
+   "prompt": "He-Who-Must-Not-Be-",
+   "reference": "Named",
+   "source": "book1 / CHAPTER 5",
+   "evidence": "ink we must expect great things from you mr potter after all he who must not be named did great things terrible yes but great harry shivered he wa"
+  },
+  {
+   "id": "closed_7",
+   "prompt": "He worked at the Ministry of",
+   "reference": "Magic",
+   "source": "book1 / CHAPTER 5",
+   "evidence": "hings up as usual hagrid muttered turning the page there s a ministry of magic harry asked before he could stop himself course said hagrid"
+  },
+  {
+   "id": "closed_8",
+   "prompt": "Platform nine and three-",
+   "reference": "quarters",
+   "source": "book1 / CHAPTER 6",
+   "evidence": "the journey from platform nine and three quarters h arry s last month with the dursleys wasn t fun true dudley"
+  },
+  {
+   "id": "closed_9",
+   "prompt": "They went shopping in Diagon",
+   "reference": "Alley",
+   "source": "book1 / CHAPTER 5",
+   "evidence": "diagon alley h arry woke early the next morning although he could tell it"
+  }
+ ],
+ "forced": [
+  {
+   "id": "forced_0",
+   "prompt": "Harry's snowy owl was called",
+   "candidates": [
+    " Hedwig",
+    " Errol",
+    " Pigwidgeon",
+    " Fawkes"
+   ],
+   "gold": 0,
+   "source": "book1 / CHAPTER 6",
+   "evidence": "room with his new owl for company he had decided to call her hedwig a name he had found in a history of magic his school books w"
+  },
+  {
+   "id": "forced_1",
+   "prompt": "Dumbledore's phoenix was called",
+   "candidates": [
+    " Fawkes",
+    " Hedwig",
+    " Buckbeak",
+    " Norbert"
+   ],
+   "gold": 0,
+   "source": "book2 / CHAPTER 12",
+   "evidence": "et a move on he chuckled at the stunned look on harry s face fawkes is a phoenix harry phoenixes burst into flame when it is tim"
+  },
+  {
+   "id": "forced_2",
+   "prompt": "The Weasleys' old family owl was",
+   "candidates": [
+    " Errol",
+    " Hedwig",
+    " Fawkes",
+    " Crookshanks"
+   ],
+   "gold": 0,
+   "source": "book2 / CHAPTER 3",
+   "evidence": "ed when you didn t answer any of my letters i thought it was errol s fault at first who s errol p a g e 35 harry potter and the"
+  },
+  {
+   "id": "forced_3",
+   "prompt": "Hermione's cat was called",
+   "candidates": [
+    " Crookshanks",
+    " Scabbers",
+    " Trevor",
+    " Hedwig"
+   ],
+   "gold": 0,
+   "source": "book3 / CHAPTER 4",
+   "evidence": "head and then propelled itself spitting madly at scabbers no crookshanks no cried the witch but scabbers shot from between her hands"
+  },
+  {
+   "id": "forced_4",
+   "prompt": "Ron's pet rat was called",
+   "candidates": [
+    " Scabbers",
+    " Trevor",
+    " Crookshanks",
+    " Fang"
+   ],
+   "gold": 0,
+   "source": "book1 / CHAPTER 6",
+   "evidence": "et and pulled out a fat gray rat which was asleep his name s scabbers and he s useless he hardly ever wakes up percy got an owl fr"
+  },
+  {
+   "id": "forced_5",
+   "prompt": "Neville's toad was called",
+   "candidates": [
+    " Trevor",
+    " Scabbers",
+    " Fang",
+    " Errol"
+   ],
+   "gold": 0,
+   "source": "book1 / CHAPTER 6",
+   "evidence": "rid who was checking the boats as people climbed out of them trevor cried neville blissfully holding out his hands then they cla"
+  },
+  {
+   "id": "forced_6",
+   "prompt": "Hagrid's boarhound was called",
+   "candidates": [
+    " Fang",
+    " Fluffy",
+    " Trevor",
+    " Buckbeak"
+   ],
+   "gold": 0,
+   "source": "book1 / CHAPTER 8",
+   "evidence": "veral booming barks then hagrid s voice rang out saying back fang back hagrid s big hairy face appeared in the crack as he pul"
+  },
+  {
+   "id": "forced_7",
+   "prompt": "The hippogriff was called",
+   "candidates": [
+    " Buckbeak",
+    " Fawkes",
+    " Norbert",
+    " Aragog"
+   ],
+   "gold": 0,
+   "source": "book3 / CHAPTER 6",
+   "evidence": "harry roared hagrid right then let s see how yeh get on with buckbeak 93 he untied one of the chains pulled the gray hippogriff aw"
+  },
+  {
+   "id": "forced_8",
+   "prompt": "The three-headed dog was called",
+   "candidates": [
+    " Fluffy",
+    " Fang",
+    " Norbert",
+    " Aragog"
+   ],
+   "gold": 0,
+   "source": "book1 / CHAPTER 11",
+   "evidence": "t s guarding hagrid dropped the teapot how do you know about fluffy he said fluffy yeah he s mine bought him off a greek chappie"
+  },
+  {
+   "id": "forced_9",
+   "prompt": "The Potions master was Professor",
+   "candidates": [
+    " Snape",
+    " McGonagall",
+    " Flitwick",
+    " Sprout"
+   ],
+   "gold": 0,
+   "source": "book1 / CHAPTER 8",
+   "evidence": "the potions master t here look where next to the tall kid with the red hair wea"
+  }
+ ],
+ "continuation": [
+  {
+   "id": "cont_0",
+   "prompt": "Harry opened the door and",
+   "reference": null,
+   "source": "open-ended prompt"
+  },
+  {
+   "id": "cont_1",
+   "prompt": "Hermione looked up from her book and",
+   "reference": null,
+   "source": "open-ended prompt"
+  },
+  {
+   "id": "cont_2",
+   "prompt": "Snape swept into the dungeon and",
+   "reference": null,
+   "source": "open-ended prompt"
+  },
+  {
+   "id": "cont_3",
+   "prompt": "The Great Hall was",
+   "reference": null,
+   "source": "open-ended prompt"
+  },
+  {
+   "id": "cont_4",
+   "prompt": "Phoenixes burst into flame when it is time",
+   "reference": "Phoenixes burst into flame when it is time for them to die and are reborn from the ashes.",
+   "source": "held-out sentence (seed 1337)"
+  },
+  {
+   "id": "cont_5",
+   "prompt": "Then, still stunned at what they had just",
+   "reference": "Then, still stunned at what they had just done, they sprinted up to Moaning Myrtle’s bathroom.",
+   "source": "held-out sentence (seed 1337)"
+  }
+ ]
+}

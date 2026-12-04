@@ -1,0 +1,622 @@
+{
+  "held_out_perplexity": 242.37892588186517,
+  "train_loss_curve": [
+    8.29379940032959,
+    7.582188606262207,
+    7.147226810455322,
+    6.919600963592529,
+    6.663869857788086,
+    6.68692684173584,
+    6.560905933380127,
+    6.539005279541016,
+    6.444988250732422,
+    6.367956161499023,
+    6.2844696044921875,
+    6.182495594024658,
+    6.233966827392578,
+    6.088751792907715,
+    6.034111022949219,
+    5.886503219604492,
+    5.700924396514893,
+    5.830742359161377,
+    5.661777496337891,
+    5.647214889526367,
+    5.566758155822754,
+    5.505149841308594,
+    5.546750545501709,
+    5.494593143463135,
+    5.398396015167236,
+    5.4699273109436035,
+    5.398770332336426,
+    5.1504316329956055,
+    5.370992660522461,
+    5.357412338256836,
+    5.1910552978515625,
+    5.2087931632995605,
+    5.227699279785156,
+    5.0500807762146,
+    5.13401985168457,
+    5.243795394897461,
+    5.206709861755371,
+    5.2760114669799805,
+    5.119500637054443,
+    5.00566291809082,
+    5.088911056518555,
+    5.009577751159668,
+    5.046572685241699,
+    4.899959564208984,
+    5.041900634765625,
+    4.958220481872559,
+    4.963134288787842,
+    4.895820617675781,
+    5.0365142822265625,
+    5.029984951019287
+  ],
+  "attention_scaling_results": [
+    {
+      "label": "standard",
+      "attention_scale": null,
+      "alpha_value": 0.125,
+      "held_out_ppl": 242.37892588186517,
+      "train_loss_steps": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        190,
+        200,
+        210,
+        220,
+        230,
+        240,
+        250,
+        260,
+        270,
+        280,
+        290,
+        300,
+        310,
+        320,
+        330,
+        340,
+        350,
+        360,
+        370,
+        380,
+        390,
+        400,
+        410,
+        420,
+        430,
+        440,
+        450,
+        460,
+        470,
+        480,
+        490,
+        500
+      ],
+      "train_loss_curve": [
+        8.29379940032959,
+        7.582188606262207,
+        7.147226810455322,
+        6.919600963592529,
+        6.663869857788086,
+        6.68692684173584,
+        6.560905933380127,
+        6.539005279541016,
+        6.444988250732422,
+        6.367956161499023,
+        6.2844696044921875,
+        6.182495594024658,
+        6.233966827392578,
+        6.088751792907715,
+        6.034111022949219,
+        5.886503219604492,
+        5.700924396514893,
+        5.830742359161377,
+        5.661777496337891,
+        5.647214889526367,
+        5.566758155822754,
+        5.505149841308594,
+        5.546750545501709,
+        5.494593143463135,
+        5.398396015167236,
+        5.4699273109436035,
+        5.398770332336426,
+        5.1504316329956055,
+        5.370992660522461,
+        5.357412338256836,
+        5.1910552978515625,
+        5.2087931632995605,
+        5.227699279785156,
+        5.0500807762146,
+        5.13401985168457,
+        5.243795394897461,
+        5.206709861755371,
+        5.2760114669799805,
+        5.119500637054443,
+        5.00566291809082,
+        5.088911056518555,
+        5.009577751159668,
+        5.046572685241699,
+        4.899959564208984,
+        5.041900634765625,
+        4.958220481872559,
+        4.963134288787842,
+        4.895820617675781,
+        5.0365142822265625,
+        5.029984951019287
+      ],
+      "final_train_loss": 5.029984951019287,
+      "train_steps": 500,
+      "train_time_s": 56.41,
+      "attn_entropy": 3.0003116130828857,
+      "attn_max_prob": 0.23010191321372986
+    },
+    {
+      "label": "unscaled",
+      "attention_scale": 1.0,
+      "alpha_value": 1.0,
+      "held_out_ppl": 242.16922337850593,
+      "train_loss_steps": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        190,
+        200,
+        210,
+        220,
+        230,
+        240,
+        250,
+        260,
+        270,
+        280,
+        290,
+        300,
+        310,
+        320,
+        330,
+        340,
+        350,
+        360,
+        370,
+        380,
+        390,
+        400,
+        410,
+        420,
+        430,
+        440,
+        450,
+        460,
+        470,
+        480,
+        490,
+        500
+      ],
+      "train_loss_curve": [
+        8.274127960205078,
+        7.577217102050781,
+        7.14367151260376,
+        6.917779922485352,
+        6.657196044921875,
+        6.653281211853027,
+        6.525568962097168,
+        6.498161792755127,
+        6.407886505126953,
+        6.338823318481445,
+        6.253073692321777,
+        6.154523849487305,
+        6.216023921966553,
+        6.065425395965576,
+        6.019189834594727,
+        5.876237869262695,
+        5.6984100341796875,
+        5.827017307281494,
+        5.659781455993652,
+        5.642080783843994,
+        5.566577911376953,
+        5.507519721984863,
+        5.553049087524414,
+        5.495797157287598,
+        5.4042463302612305,
+        5.47177791595459,
+        5.40596866607666,
+        5.161450386047363,
+        5.370378494262695,
+        5.35683536529541,
+        5.197863578796387,
+        5.218257904052734,
+        5.236458778381348,
+        5.046619415283203,
+        5.128822326660156,
+        5.235851287841797,
+        5.199743747711182,
+        5.261536598205566,
+        5.111995220184326,
+        4.9884467124938965,
+        5.062069892883301,
+        4.990045070648193,
+        5.026775360107422,
+        4.876264572143555,
+        5.022942543029785,
+        4.929415225982666,
+        4.945553779602051,
+        4.864580154418945,
+        5.018825531005859,
+        5.014126300811768
+      ],
+      "final_train_loss": 5.014126300811768,
+      "train_steps": 500,
+      "train_time_s": 56.48,
+      "attn_entropy": 1.7956080436706543,
+      "attn_max_prob": 0.46199557185173035
+    }
+  ],
+  "extrinsic_probe_accuracy": 0.7142857142857143,
+  "train_steps": 500,
+  "train_loss_steps": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100,
+    110,
+    120,
+    130,
+    140,
+    150,
+    160,
+    170,
+    180,
+    190,
+    200,
+    210,
+    220,
+    230,
+    240,
+    250,
+    260,
+    270,
+    280,
+    290,
+    300,
+    310,
+    320,
+    330,
+    340,
+    350,
+    360,
+    370,
+    380,
+    390,
+    400,
+    410,
+    420,
+    430,
+    440,
+    450,
+    460,
+    470,
+    480,
+    490,
+    500
+  ],
+  "param_count": 5203456,
+  "seed": 1337,
+  "probe_scoring_rule": "closed QA: expected answer's first token in top-5; forced choice: reference has highest total log-prob",
+  "probe_results": {
+    "closed_qa": [
+      {
+        "prompt": "Harry\u2019s owl was called",
+        "answer": " Hedwig",
+        "log_prob": -8.464098930358887,
+        "n_tokens": 1,
+        "first_token_prob": 0.00021090579684823751,
+        "first_token_rank": 237,
+        "in_top5": false
+      },
+      {
+        "prompt": "The headmaster of Hogwarts was Albus",
+        "answer": " Dumbledore",
+        "log_prob": -1.7038077116012573,
+        "n_tokens": 1,
+        "first_token_prob": 0.18198925256729126,
+        "first_token_rank": 1,
+        "in_top5": true
+      },
+      {
+        "prompt": "He-Who-Must-Not-Be-Named was Lord",
+        "answer": " Voldemort",
+        "log_prob": -3.5834105014801025,
+        "n_tokens": 1,
+        "first_token_prob": 0.027780791744589806,
+        "first_token_rank": 5,
+        "in_top5": true
+      },
+      {
+        "prompt": "Harry\u2019s best friend was Ron",
+        "answer": " Weasley",
+        "log_prob": -8.280853271484375,
+        "n_tokens": 1,
+        "first_token_prob": 0.0002533210499677807,
+        "first_token_rank": 160,
+        "in_top5": false
+      }
+    ],
+    "forced_choice": [
+      {
+        "prefix": "Harry raised his wand and shouted, \u201cExpecto",
+        "correct": " Patronum",
+        "picked": " Patronum",
+        "scores": {
+          " Patronum": -17.30886459350586,
+          " Toaster": -23.515483856201172
+        }
+      },
+      {
+        "prefix": "Harry, Ron and",
+        "correct": " Hermione",
+        "picked": " Hermione",
+        "scores": {
+          " Hermione": -3.0589776039123535,
+          " Dudley": -7.335788249969482
+        }
+      },
+      {
+        "prefix": "Harry was sorted into",
+        "correct": " Gryffindor",
+        "picked": " Gryffindor",
+        "scores": {
+          " Gryffindor": -7.990769386291504,
+          " Slytherin": -8.66368293762207,
+          " Hufflepuff": -9.81778621673584,
+          " Ravenclaw": -9.751236915588379
+        }
+      }
+    ],
+    "continuation": [
+      {
+        "prompt": "Harry stepped into the Great Hall and",
+        "output": "Harry stepped into the Great Hall and \nthe time of the Dark Arts, now, who had been \nfadaderily. At \nHarry, who was a \nw"
+      },
+      {
+        "prompt": "\u201cRon,\u201d said Hermione,",
+        "output": "\u201cRon,\u201d said Hermione, \u201cI will have to me.\u201d \n\u201cSo \u2014\u201d \n\u201cWell, and Hermione, all, not that \u2014 we can \nThe Lord\u2019s"
+      },
+      {
+        "prompt": "Professor McGonagall looked at",
+        "output": "Professor McGonagall looked at the others, had been.\n\"No, the door,'tt a loud in a time, but a little cloak?\" said Ron, in"
+      }
+    ]
+  },
+  "ppl_vs_steps": [
+    {
+      "step": 0,
+      "tokens_seen": 0,
+      "held_out_ppl": 777033.0648514911
+    },
+    {
+      "step": 50,
+      "tokens_seen": 409600,
+      "held_out_ppl": 1020.3788718808462
+    },
+    {
+      "step": 100,
+      "tokens_seen": 819200,
+      "held_out_ppl": 825.7113045219369
+    },
+    {
+      "step": 150,
+      "tokens_seen": 1228800,
+      "held_out_ppl": 593.3751898143435
+    },
+    {
+      "step": 200,
+      "tokens_seen": 1638400,
+      "held_out_ppl": 455.3887331021836
+    },
+    {
+      "step": 250,
+      "tokens_seen": 2048000,
+      "held_out_ppl": 369.08494666649307
+    },
+    {
+      "step": 300,
+      "tokens_seen": 2457600,
+      "held_out_ppl": 336.0433675699756
+    },
+    {
+      "step": 350,
+      "tokens_seen": 2867200,
+      "held_out_ppl": 303.56292909709333
+    },
+    {
+      "step": 400,
+      "tokens_seen": 3276800,
+      "held_out_ppl": 274.4386371557456
+    },
+    {
+      "step": 450,
+      "tokens_seen": 3686400,
+      "held_out_ppl": 265.60114014359135
+    },
+    {
+      "step": 500,
+      "tokens_seen": 4096000,
+      "held_out_ppl": 242.37892588186517
+    }
+  ],
+  "dialogue_vs_narration": {
+    "dialogue": {
+      "n": 15,
+      "ppl": 221.35808088685422,
+      "median_ppl": 139.39068233877958,
+      "avg_tokens": 25.866666666666667
+    },
+    "narration": {
+      "n": 15,
+      "ppl": 263.3997708768761,
+      "median_ppl": 253.53925072186357,
+      "avg_tokens": 30.466666666666665
+    }
+  },
+  "hardest_tokens": [
+    {
+      "token": "M",
+      "nll": 13.20396900177002,
+      "type": "no-space piece (subword or word after a quote)",
+      "context": "\""
+    },
+    {
+      "token": " squealed",
+      "nll": 12.812399864196777,
+      "type": "other word",
+      "context": " \nall of whose occupants"
+    },
+    {
+      "token": " dark",
+      "nll": 12.322260856628418,
+      "type": "other word",
+      "context": "Rowling \neverything going"
+    },
+    {
+      "token": " Rosmerta",
+      "nll": 12.165528297424316,
+      "type": "capitalised word (names, sentence starts)",
+      "context": "\u201cI sometimes offer"
+    },
+    {
+      "token": " visit",
+      "nll": 11.873268127441406,
+      "type": "other word",
+      "context": "custom, or else"
+    },
+    {
+      "token": " disappear",
+      "nll": 11.836416244506836,
+      "type": "other word",
+      "context": "\"Make them"
+    },
+    {
+      "token": " reply",
+      "nll": 11.816719055175781,
+      "type": "other word",
+      "context": " Buckbeak,\u201d he added, in"
+    },
+    {
+      "token": " met",
+      "nll": 11.734800338745117,
+      "type": "other word",
+      "context": " and \nthe same fate"
+    },
+    {
+      "token": " shrilly",
+      "nll": 11.725686073303223,
+      "type": "other word",
+      "context": "all of whose occupants squealed"
+    },
+    {
+      "token": " mess",
+      "nll": 11.545208930969238,
+      "type": "other word",
+      "context": "\u2019t thank \nyou for"
+    },
+    {
+      "token": " posit",
+      "nll": 11.391986846923828,
+      "type": "other word",
+      "context": "He was"
+    },
+    {
+      "token": "\nLupin",
+      "nll": 11.346457481384277,
+      "type": "capitalised word (names, sentence starts)",
+      "context": " time -- and him -- Voldemort"
+    },
+    {
+      "token": " Polyjuice",
+      "nll": 11.297012329101562,
+      "type": "capitalised word (names, sentence starts)",
+      "context": " spill a drop of his"
+    },
+    {
+      "token": " inqu",
+      "nll": 11.218666076660156,
+      "type": "other word",
+      "context": " in reply to Harry\u2019s"
+    },
+    {
+      "token": " bloke",
+      "nll": 11.111007690429688,
+      "type": "other word",
+      "context": " know the Prince \nwas a"
+    },
+    {
+      "token": " writ",
+      "nll": 11.10213851928711,
+      "type": "other word",
+      "context": "It\u2019s the way he"
+    },
+    {
+      "token": " separ",
+      "nll": 11.040863037109375,
+      "type": "other word",
+      "context": "\u201cWe\u2019ll \ntake"
+    },
+    {
+      "token": " dev",
+      "nll": 11.02181625366211,
+      "type": "other word",
+      "context": "Kreacher wasn\u2019t quite as"
+    },
+    {
+      "token": "ts",
+      "nll": 10.987531661987305,
+      "type": "no-space piece (subword or word after a quote)",
+      "context": "I"
+    },
+    {
+      "token": " celebr",
+      "nll": 10.933618545532227,
+      "type": "other word",
+      "context": " heard \nMalfoy whooping,"
+    }
+  ]
+}

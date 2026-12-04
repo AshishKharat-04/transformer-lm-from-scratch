@@ -1,0 +1,16 @@
+{
+  "experiment": "part5",
+  "smoke_test": false,
+  "vocab_size": 8000,
+  "d_model": 256,
+  "n_layers": 4,
+  "n_heads": 4,
+  "d_ff": 1024,
+  "max_seq_len": 256,
+  "dropout": 0.1,
+  "norm_first": false,
+  "model_class": "BuiltinDecoderLM",
+  "pos_emb_type": "sinusoidal",
+  "attention": "nn.TransformerEncoderLayer (MHA)",
+  "param_count": 5207552
+}
